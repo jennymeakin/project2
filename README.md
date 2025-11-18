@@ -5,12 +5,10 @@
 
 import random
 
-# Step 1: Computer makes a random throw
 def get_computer_throw():
     throws = ["rock", "paper", "scissors"]
     return random.choice(throws)
 
-# Step 2: Get the user's throw and validate it
 def get_user_throw():
     while True:
         user_input = input("What is your throw? (r/p/s): ").lower()
@@ -23,7 +21,6 @@ def get_user_throw():
         else:
             print("Invalid input. Please enter r, p, or s.")
 
-# Step 3: Compare user and computer throws
 def compare_throws(user_throw, computer_throw):
     if user_throw == computer_throw:
         return "tie"
@@ -34,7 +31,6 @@ def compare_throws(user_throw, computer_throw):
     else:
         return "lose"
 
-# Step 4: Play one round
 def play_one_round():
     print("---------------------------------")
     user_throw = get_user_throw()
@@ -55,13 +51,11 @@ def play_one_round():
     print("---------------------------------")
     return result
 
-# Step 5: Ask if the user wants to play again
 def play_again():
     choice = input("Do you want to play again? (yes/no): ").lower()
     print("---------------------------------")
     return choice == "yes"
 
-# Step 6: Play multiple rounds and keep score
 def play_game():
     games_played = 0
     user_wins = 0
@@ -81,7 +75,6 @@ def play_game():
 
     finish_game(games_played, user_wins, computer_wins)
 
-# Step 7: Start and finish helper functions
 def start_game():
     print("-- Welcome to PY-Rocks ---")
     print("---------------------------------")
@@ -95,11 +88,10 @@ def finish_game(games_played, user_wins, computer_wins):
     print(f"The computer won {computer_wins} time(s).")
     print("Thanks for playing PY-Rocks!")
 
-# Step 8: Main program
 def main():
     start_game()
     play_game()
 
-# Run the program
 if __name__ == "__main__":
     main()
+
